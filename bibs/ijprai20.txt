@@ -1,0 +1,10 @@
+@article{zhan2020feature,
+  title={Feature-Based Online Representation Algorithm for Streaming Time Series Similarity Search},
+  author={Zhan, Peng and Sun, Changchang and Hu, Yupeng and Luo, Wei and Zheng, Jiecai and Li, Xueqing},
+  journal={International Journal of Pattern Recognition and Artificial Intelligence},
+  volume={34},
+  number={05},
+  pages={2050010},
+  year={2020},
+  publisher={World Scientific}
+}
